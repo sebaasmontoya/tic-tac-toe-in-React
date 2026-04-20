@@ -1,0 +1,1 @@
+Aplicación web del clásico juego Tres en Raya (Tic-Tac-Toe) desarrollada con React y Vite, enfocada en simplicidad, rendimiento y buena estructura de código.
